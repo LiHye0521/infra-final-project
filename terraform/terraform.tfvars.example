@@ -1,0 +1,4 @@
+api_key           = "이곳에_API_키를_입력하세요"
+secret_key        = "이곳에_Secret_키를_입력하세요"
+name_prefix       = "32xxxxxx_minam"
+shared_network_id = "Shared Network ID를 여기에 넣으세요"

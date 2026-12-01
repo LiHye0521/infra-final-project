@@ -1,0 +1,10 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+tf.plan
+terraform.tfvars
+.env
+*.key
+*.pem
+secrets/
