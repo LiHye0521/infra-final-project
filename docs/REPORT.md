@@ -18,3 +18,7 @@
 | **Cache/Session** | `cache-32200792` | Small (1 vCPU / 2 GiB) | Redis 세션·조회 캐시, 내부망(Web 서버 IP만 허용) 접근 제한 |
 | **Database** | `db-32200792` | Medium (2 vCPU / 4 GiB) | MariaDB 인사·급여 원장 DB, 외부 차단 및 Web 서버 대역만 3306 허용 |
 | **합계** | **총 4대** | **5 vCPU / 10 GiB** | **SOLID Cloud 계정 한도(6 vCPU / 12 GiB) 내 최적 배치** |
+
+## 3. IaC 환경 및 리소스 조회 구성
+- SOLID Cloud(`DKU`)의 Zone, Ubuntu 24.04 템플릿, Compute Offering(`Small`, `Medium`)을 `data` 블록으로 조회해 환경 종속 ID 하드코딩을 줄임.
+- API 자격 증명(`api_key`, `secret_key`)과 네트워크 식별자(`shared_network_id`)는 변수 및 `terraform.tfvars`로 분리하고 `.gitignore`와 Gitleaks로 유출을 차단함.
