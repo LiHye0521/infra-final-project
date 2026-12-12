@@ -1,3 +1,4 @@
+#이미 있는 것을 읽어오는 조회 블럭
 data "cloudstack_zone" "dku" {
   filter {
     name  = "name"

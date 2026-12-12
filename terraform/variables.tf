@@ -25,3 +25,15 @@ variable "shared_network_id" {
   description = "SOLID Cloud의 Shared Network ID"
   type        = string
 }
+
+variable "web_count" {
+  description = "웹 서버 대수"
+  type        = number
+  default     = 2
+}
+
+variable "vm_password" {
+  description = "ubuntu 계정 비밀번호 (프로젝트용)"
+  type        = string
+  default     = "ubuntu"
+}

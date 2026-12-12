@@ -8,3 +8,4 @@ terraform.tfvars
 *.key
 *.pem
 secrets/
+verify-out/
