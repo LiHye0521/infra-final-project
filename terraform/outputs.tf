@@ -17,9 +17,9 @@ output "ansible_inventory" {
   description = "Ansible 인벤토리 형식 출력"
   value       = <<-EOT
     [web]
-    %{ for ip in cloudstack_instance.web[*].ip_address ~}
+    %{for ip in cloudstack_instance.web[*].ip_address~}
     ${ip}
-    %{ endfor ~}
+    %{endfor~}
 
     [cache]
     ${cloudstack_instance.cache.ip_address}
