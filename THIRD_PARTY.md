@@ -14,3 +14,6 @@
 | **UFW (Uncomplicated Firewall)** | 호스트 기반 최소 권한 방화벽 통제 | GPLv3 | https://launchpad.net/ufw |
 | **Trivy** | Terraform IaC 코드 정적 보안 분석 | Apache-2.0 | https://github.com/aquasecurity/trivy |
 | **ApacheBench (`apache2-utils`)** | 웹 계층 부하 테스트(RPS/지연시간 측정) | Apache-2.0 | https://httpd.apache.org/docs/2.4/programs/ab.html |
+
+# 버전정리
+Terraform (>= 1.x), CloudStack Provider (~> 0.5.0), Ubuntu (24.04 LTS), Nginx (1.24.0), Redis (7.x), MariaDB (10.11), ApacheBench (2.3), Trivy (0.x)
